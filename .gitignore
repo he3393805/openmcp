@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+
+# 构建输出
+dist/
+
+# 运行时数据（每台机器不同）
+messages.json
+
+# opencode 本地配置（机器相关）
+.omp/
+
+# 临时日志 / 测试输出
+temp/
+*.log
+
+# OS 隐藏文件
+Thumbs.db
+.DS_Store
+Desktop.ini
